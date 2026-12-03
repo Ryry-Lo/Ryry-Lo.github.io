@@ -1,16 +1,8 @@
 Background{
 width: 600px;
 height: 300px;
-background-image: url('banner.jpg');
-background-size: cover; /* Ensures image covers the area */
-background-position: center; /* Centers the image */
-background-repeat: no-repeat; /* Prevents tiling */
+background-image: url('https://images.teepublic.com/derived/production/designs/87004492_0/1769572577/i_p:c_191919,wmk,s_630,q_90.jpg');
+background-size: cover;
+background-position: center; /* Centers 
+background-repeat: no-repeat; 
 }
-</style>
-</head>
-<body>
-
-<div class="bg-banner"></div>
-
-</body>
-</html>
